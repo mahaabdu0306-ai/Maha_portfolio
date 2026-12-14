@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R] /Contents 10 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [135 756 260 768] /Border [0 0 0] /A << /S /URI /URI (mailto:mahaabdu03036@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 742 260 755] /Border [0 0 0] /A << /S /URI /URI (https://lk.linkedin.com/in/fathimamaha0625) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [275 742 465 755] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mahaabdu0306-ai) >> >>
+endobj
+10 0 obj
+<< /Length 4995 >>
+stream
+0.145 0.388 0.922 rg 0 834 595 8 re f
+BT 0.118 0.161 0.231 rg /F2 21 Tf 48 796 Td (A. FATHIMA MAHA) Tj ET
+BT 0.145 0.388 0.922 rg /F2 11.5 Tf 48 777 Td (Aspiring Data Engineer) Tj ET
+BT 0.392 0.455 0.545 rg /F1 9.3 Tf 48 760 Td (Ampara, Sri Lanka   |   mahaabdu03036@gmail.com) Tj ET
+BT 0.145 0.388 0.922 rg /F1 9.3 Tf 48 746 Td (LinkedIn: lk.linkedin.com/in/fathimamaha0625   |   GitHub: github.com/mahaabdu0306-ai) Tj ET
+0.145 0.388 0.922 RG 1 w 48 734 m 547 734 l S
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 712 Td (PROFESSIONAL SUMMARY) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 707 m 547 707 l S
+BT 0.118 0.161 0.231 rg /F1 9.6 Tf 48 694 Td (Second-year B.I.C.T. \(Hons\) undergraduate at the University of Vavuniya, Sri Lanka, with a strong academic) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.6 Tf 48 680 Td (foundation in Mathematics, Statistics, Programming, and Information Technology. Aspiring Data Engineer) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.6 Tf 48 666 Td (passionate about structured data processing, databases, and building reliable data solutions.) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 640 Td (EDUCATION) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 635 m 547 635 l S
+BT 0.118 0.161 0.231 rg /F2 10.2 Tf 48 621 Td (University of Vavuniya, Sri Lanka) Tj ET
+BT 0.145 0.388 0.922 rg /F2 9.2 Tf 422.8 621 Td (Second Year Undergraduate) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.6 Tf 48 607 Td (B.I.C.T. \(Hons\) – Bachelor of Information and Communication Technology) Tj ET
+BT 0.118 0.161 0.231 rg /F2 9.5 Tf 48 593 Td (Current Overall GPA: 3.62) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 567 Td (TECHNICAL SKILLS) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 562 m 547 562 l S
+BT 0.118 0.161 0.231 rg /F2 9.5 Tf 48 548 Td (Programming Languages:) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.5 Tf 172 548 Td (Python, Java, C, C++, JavaScript) Tj ET
+BT 0.118 0.161 0.231 rg /F2 9.5 Tf 48 533 Td (Data & Analytical Skills:) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.5 Tf 172 533 Td (Microsoft Excel, Data Analysis, Mathematics, Statistics, Problem Solving) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 507 Td (ACADEMIC PROJECTS) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 502 m 547 502 l S
+BT 0.118 0.161 0.231 rg /F2 10 Tf 48 488 Td (Student Performance & Attendance Analysis) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.8 Tf 365.9 488 Td (Microsoft Excel · Pivot Tables · KPI Cards) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 474 Td (•  Cleaned raw academic and attendance datasets using Microsoft Excel to ensure consistent records.) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 460 Td (•  Conducted student performance and attendance analysis using Pivot Tables and data visualization.) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 446 Td (•  Developed an interactive Excel dashboard with KPI cards to present clear academic insights.) Tj ET
+BT 0.118 0.161 0.231 rg /F2 10 Tf 48 425 Td (Smart Washroom Entry Time Control System) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.8 Tf 374.5 425 Td (Human-Computer Interaction Group Project) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 411 Td (•  Collaborated in a university Human-Computer Interaction \(HCI\) group project on timed entry control.) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 397 Td (•  Designed occupied/vacant status indicators, countdown display, and alert system to improve shared) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 67 384 Td (washroom management.) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 358 Td (VOLUNTEERING EXPERIENCE) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 353 m 547 353 l S
+BT 0.118 0.161 0.231 rg /F2 10 Tf 48 339 Td (Volunteer – Computer and Documentation Support) Tj ET
+BT 0.392 0.455 0.545 rg /F2 9 Tf 415.8 339 Td (October 2024 – January 2025) Tj ET
+BT 0.392 0.455 0.545 rg /F3 9.4 Tf 48 325 Td (AK/AL-Muneera Girls’ High School, Addalaichenai  \(Volunteering\)) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 311 Td (•  Provided computer-related operational and technical support for school staff.) Tj ET
+BT 0.24 0.29 0.36 rg /F1 9.3 Tf 56 297 Td (•  Assisted with documentation preparation, formatting, and administrative record keeping.) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 271 Td (CERTIFICATES) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 266 m 547 266 l S
+BT 0.118 0.161 0.231 rg /F1 9.3 Tf 56 252 Td (•  Python Programming – Centre for Open and Distance Learning \(CODL\), University of Moratuwa, Sri Lanka) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.3 Tf 56 237 Td (•  Python for Beginners – Centre for Open and Distance Learning \(CODL\), University of Moratuwa, Sri Lanka) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.3 Tf 56 222 Td (•  Tertiary Education through Career Guidance – 2024) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.3 Tf 56 207 Td (•  English Language Skill Development Programme – 2019) Tj ET
+BT 0.118 0.161 0.231 rg /F1 9.3 Tf 56 192 Td (•  Pre-Marital Counselling and Life Skills Programme – 2024) Tj ET
+BT 0.145 0.388 0.922 rg /F2 10.5 Tf 48 166 Td (LANGUAGES) Tj ET
+0.82 0.86 0.91 RG 0.8 w 48 161 m 547 161 l S
+BT 0.118 0.161 0.231 rg /F1 9.6 Tf 48 147 Td (Tamil   ·   English   ·   Sinhala) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000290 00000 n 
+0000000387 00000 n 
+0000000489 00000 n 
+0000000594 00000 n 
+0000000738 00000 n 
+0000000893 00000 n 
+0000001041 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+6088
+%%EOF
